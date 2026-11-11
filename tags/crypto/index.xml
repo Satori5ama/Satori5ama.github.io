@@ -34,10 +34,10 @@
 1. Fermat 方法(|p-q|较小)
 </h2><p>由</p>
 $$
-\frac{(p + q)^2}{4} - n = \frac{(p - q)^2}{4} - pq
+\frac{(p &#43; q)^2}{4} - n = \frac{(p - q)^2}{4} - pq
 $$<p>如果 $|p - q|$ 小，则</p>
 $$
-\frac{(p - q)^2}{4} \text{也小，因此} \frac{(p + q)^2}{4} \text{稍大于} n, \frac{(p + q)}{2}\text{稍大于} \sqrt{n}
+\frac{(p - q)^2}{4} \text{也小，因此} \frac{(p &#43; q)^2}{4} \text{稍大于} n, \frac{(p &#43; q)}{2}\text{稍大于} \sqrt{n}
 $$<p>可得 $n$ 的如下分解步骤：</p>
         
         <hr><p>本文2024-10-08首发于<a href='https://satori5ama.github.io/'>终端出口</a>，最后修改于2024-10-08</p>]]></description><category>笔记</category></item></channel></rss>

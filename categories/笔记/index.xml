@@ -1,4 +1,9 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>笔记 on 终端出口</title><link>https://satori5ama.github.io/categories/%E7%AC%94%E8%AE%B0/</link><description>Recent content from 终端出口</description><generator>Hugo</generator><language>zh-CN</language><managingEditor>satori5ama@foxmail.com (Satori5ama)</managingEditor><webMaster>satori5ama@foxmail.com (Satori5ama)</webMaster><copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright><lastBuildDate>Tue, 14 Jan 2025 19:52:25 +0800</lastBuildDate><atom:link href="https://satori5ama.github.io/categories/%E7%AC%94%E8%AE%B0/index.xml" rel="self" type="application/rss+xml"/><item><title>人工智能简答题小结</title><link>https://satori5ama.github.io/post/summary-of-short-answer-questions-on-artificial-intelligence/</link><pubDate>Tue, 14 Jan 2025 08:52:25 +0800</pubDate><author>satori5ama@foxmail.com (Satori5ama)</author><guid>https://satori5ama.github.io/post/summary-of-short-answer-questions-on-artificial-intelligence/</guid><description>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>笔记 on 终端出口</title><link>https://satori5ama.github.io/categories/%E7%AC%94%E8%AE%B0/</link><description>Recent content from 终端出口</description><generator>Hugo</generator><language>zh-CN</language><managingEditor>satori5ama@foxmail.com (Satori5ama)</managingEditor><webMaster>satori5ama@foxmail.com (Satori5ama)</webMaster><copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright><lastBuildDate>Wed, 11 Nov 2026 11:43:25 +0800</lastBuildDate><atom:link href="https://satori5ama.github.io/categories/%E7%AC%94%E8%AE%B0/index.xml" rel="self" type="application/rss+xml"/><item><title>《矩阵论及其应用》第 1 章笔记</title><link>https://satori5ama.github.io/post/note-matrix-theory-chapter-1/</link><pubDate>Wed, 11 Nov 2026 11:43:25 +0800</pubDate><author>satori5ama@foxmail.com (Satori5ama)</author><guid>https://satori5ama.github.io/post/note-matrix-theory-chapter-1/</guid><description>
+<![CDATA[<h1>《矩阵论及其应用》第 1 章笔记</h1><p>作者：Satori5ama（satori5ama@foxmail.com）</p>
+        
+          我草我为什么要学高等工程数学。
+        
+        <hr><p>本文2026-11-11首发于<a href='https://satori5ama.github.io/'>终端出口</a>，最后修改于2026-11-11</p>]]></description><category>笔记</category></item><item><title>人工智能简答题小结</title><link>https://satori5ama.github.io/post/summary-of-short-answer-questions-on-artificial-intelligence/</link><pubDate>Tue, 14 Jan 2025 08:52:25 +0800</pubDate><author>satori5ama@foxmail.com (Satori5ama)</author><guid>https://satori5ama.github.io/post/summary-of-short-answer-questions-on-artificial-intelligence/</guid><description>
 <![CDATA[<h1>人工智能简答题小结</h1><p>作者：Satori5ama（satori5ama@foxmail.com）</p>
         
           <h3 id="1-能够列举并解释四类人工智能定义及其局限性">
@@ -164,58 +169,5 @@ $$\overrightarrow{P_1 P_2} \times \overrightarrow{P_3 P_4} = 0$$<h3 id="线段�
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>目的:判断A是否执行完，A执行完后B才能执行</p>
-        
-        <hr><p>本文2024-10-08首发于<a href='https://satori5ama.github.io/'>终端出口</a>，最后修改于2024-10-08</p>]]></description><category>笔记</category></item><item><title>重生之我学操作系统——第29章 基于锁的并发数据结构</title><link>https://satori5ama.github.io/post/note-os-29-lock-based-concurrent-data-structures/</link><pubDate>Tue, 08 Oct 2024 16:55:27 +0800</pubDate><author>satori5ama@foxmail.com (Satori5ama)</author><guid>https://satori5ama.github.io/post/note-os-29-lock-based-concurrent-data-structures/</guid><description>
-<![CDATA[<h1>重生之我学操作系统——第29章 基于锁的并发数据结构</h1><p>作者：Satori5ama（satori5ama@foxmail.com）</p>
-        
-          <h2 id="一并发计数器">
-<a class="header-anchor" href="#%e4%b8%80%e5%b9%b6%e5%8f%91%e8%ae%a1%e6%95%b0%e5%99%a8"></a>
-一、并发计数器
-</h2><h3 id="一个简单的计数器">
-<a class="header-anchor" href="#%e4%b8%80%e4%b8%aa%e7%ae%80%e5%8d%95%e7%9a%84%e8%ae%a1%e6%95%b0%e5%99%a8"></a>
-一个简单的计数器
-</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">typedef</span> <span class="k">struct</span> <span class="kt">counter_t</span><span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">value</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span> <span class="kt">counter_t</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">init</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">increment</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="o">++</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">decrement</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="o">--</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">get</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">rc</span> <span class="o">=</span> <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">rc</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>哪些地方需要加锁?</p>
-<p>一种加锁方法：（全局都加上锁）</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-c" data-lang="c"><span class="line"><span class="cl"><span class="k">typedef</span> <span class="k">struct</span> <span class="kt">counter_t</span><span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">value</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="kt">pthread_mutex_t</span> <span class="n">lock</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span> <span class="kt">counter_t</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">init</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_init</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">,</span> <span class="nb">NULL</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">increment</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_lock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="o">++</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_unlock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">decrement</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_lock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl">    <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="o">--</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_unlock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">get</span><span class="p">(</span><span class="kt">counter_t</span><span class="o">*</span> <span class="n">c</span><span class="p">){</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_lock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">rc</span> <span class="o">=</span> <span class="n">c</span><span class="o">-&gt;</span><span class="n">value</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl">    <span class="nf">pthread_mutex_unlock</span><span class="p">(</span><span class="o">&amp;</span><span class="n">c</span><span class="o">-&gt;</span><span class="n">lock</span><span class="p">);</span>
-</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">rc</span><span class="p">;</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>问题:扩展性差</p>
         
         <hr><p>本文2024-10-08首发于<a href='https://satori5ama.github.io/'>终端出口</a>，最后修改于2024-10-08</p>]]></description><category>笔记</category></item></channel></rss>
